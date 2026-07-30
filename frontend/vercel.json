@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://apihrms.sparklycodes.com/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://apihrms.sparklycodes.com/uploads/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
